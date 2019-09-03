@@ -1,0 +1,3 @@
+namn = värde
+
+tilldelningsspeätor är +=-
