@@ -1,7 +1,8 @@
-str
-***
-ing sträng ord eller 123 eller tqqxys inuti ''   '' eller '  '.
+string sträng ord eller 123 eller tqqxys inuti ''   '' eller '  '.
+förkortning str
 
 integer heltal 0 till 9.
+förkortning int
 
-boolean bolesk sant eller falskt.
+boolean boolesk sant eller falskt.
+förkortning bool
