@@ -1,7 +1,5 @@
-string strång ''   '' eler '  '
+**str**ing sträng ord eller 123 eller tqqxys inuti ''   '' eller '  '.
 
-'ord eler 123 eler tqqxys'
+**int**eger heltal 0 till 9.
 
-integer heltal
-
-boolean
+**bool**ean bolesk sant eller falskt.
