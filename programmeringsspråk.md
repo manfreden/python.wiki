@@ -1,4 +1,4 @@
-string strång ''  '' eler ' '
+string strång ''   '' eler '  '
 
 'ord eler 123 eler tqqxys'
 
