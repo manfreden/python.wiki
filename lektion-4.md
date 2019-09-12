@@ -22,7 +22,7 @@ a > 1 sant.
 
 a < 1 falskt.
 
-while (loopen)
+while loopen funktionen.
 
 random  randomiserar tal.
 
